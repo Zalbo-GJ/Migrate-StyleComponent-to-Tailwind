@@ -1,70 +1,48 @@
-# Getting Started with Create React App
+<div align="center">
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# PincoPanco: styled-components to Tailwind
 
-## Available Scripts
+**A landing page for a social network app, migrated from styled-components to Tailwind CSS.**
 
-In the project directory, you can run:
+<a href="https://migrate-stylecomponent-to-tailwind.vercel.app"><img src="https://img.shields.io/badge/Live_demo-migrate--stylecomponent--to--tailwind.vercel.app-000?style=for-the-badge&logo=vercel" alt="Live demo"></a>
 
-### `npm start`
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+</div>
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+<br>
 
-### `npm test`
+<p align="center"><a href="https://migrate-stylecomponent-to-tailwind.vercel.app"><img src="docs/screenshot.jpg" alt="PincoPanco landing page with a phone mockup of the chat app" width="900"></a></p>
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## About
 
-### `npm run build`
+The task was to take an existing React landing page styled with styled-components and rebuild its styling with Tailwind CSS, without changing how the page looks or behaves. Components were converted one by one into Tailwind utility classes, with shared colors and spacing moved into the Tailwind config.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Features
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Landing page with hero, feature cards and app store links
+- Privacy policy and contact pages with React Router
+- Shared theme context available to every component
+- Reusable button, card, pill, link and icon components
+- Class names sorted automatically with the Prettier Tailwind plugin
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Run it locally
 
-### `npm run eject`
+```bash
+git clone https://github.com/Zalbo-GJ/Migrate-StyleComponent-to-Tailwind.git
+cd Migrate-StyleComponent-to-Tailwind
+npm install
+npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Tech stack
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| Layer | Tools |
+| --- | --- |
+| UI | React 18, React Router, React Helmet |
+| Styling | Tailwind CSS, PostCSS, classnames |
+| Tooling | Create React App, Prettier |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+<sub>Built by <a href="https://github.com/Zalbo-GJ">Zalbo</a>.</sub>
