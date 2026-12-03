@@ -1,7 +1,7 @@
-<a href="https://migrate-stylecomponent-to-tailwind.vercel.app"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
   <img src="docs/hero-light.svg" alt="PincoPanco: styled-components to Tailwind: A landing page for a social network app, migrated from styled-components to Tailwind CSS." width="100%">
-</picture></a>
+</picture>
 
 <p align="center">
   <a href="https://migrate-stylecomponent-to-tailwind.vercel.app"><img src="https://img.shields.io/badge/▶_Open_live_demo-06b6d4?style=for-the-badge" alt="Open live demo"></a>
@@ -18,6 +18,18 @@
   <tr>
     <td width="50%" valign="top">🌗&nbsp; Shared theme context available to every component</td>
     <td width="50%" valign="top">✨&nbsp; Reusable button, card, pill, link and icon components</td>
+  </tr>
+</table>
+
+<h3 align="center">📸 Screens</h3>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/01-hero.jpg"><img src="docs/screens/01-hero.jpg" alt="Hero: App store links and a phone mockup"></a><br><b>Hero</b><br><sub>App store links and a phone mockup</sub></td>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/02-app-showcase.jpg"><img src="docs/screens/02-app-showcase.jpg" alt="App showcase: Desktop chat UI section"></a><br><b>App showcase</b><br><sub>Desktop chat UI section</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/03-why-join.jpg"><img src="docs/screens/03-why-join.jpg" alt="Why join: Feature cards, all in Tailwind"></a><br><b>Why join</b><br><sub>Feature cards, all in Tailwind</sub></td>
   </tr>
 </table>
 
